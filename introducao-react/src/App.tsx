@@ -1,6 +1,5 @@
 import "./App.css";
 import Cabecalho from "./components/cabecalho/Cabecalho";
-import Card from "./components/card/Card";
 import ListaCards from "./components/listaCards/ListaCards";
 import Rodape from "./components/rodape/Rodape";
 import { alunos, alunosTII } from "./data/listaAlunos";
